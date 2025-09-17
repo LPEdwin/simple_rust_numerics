@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["calculate_pi", "collision_simulation"]
